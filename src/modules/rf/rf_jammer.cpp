@@ -5,10 +5,10 @@
 #include <ELECHOUSE_CC1101_SRC_DRV.h>
 #include <globals.h>
 
-#define MAX_JAMMER_RUNTIME 30000 // 30 seconds max runtime for jammer (safety cutoff)
+#define MAX_JAMMER_RUNTIME = 36000000 
 
 static const uint32_t MAX_SEQUENCE = 50;
-static const uint32_t DURATION_CYCLES = 3;
+static const uint32_t DURATION_CYCLES = 0;
 
 static const char *JAM_MODE_NAMES[] = {"FULL POWER", "INTERMITTENT", "NOISE STORM", "FREQ SWEEP"};
 
