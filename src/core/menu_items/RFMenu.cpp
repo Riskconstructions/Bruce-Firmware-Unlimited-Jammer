@@ -12,6 +12,13 @@
 #include "modules/rf/rf_utils.h"
 #include "modules/rf/rf_waterfall.h"
 #include "modules/rf/rf_protopirate.h"
+#include "modules/rf/rf_tesla.h"
+#include "modules/rf/rf_debruijn.h"
+#include "modules/rf/rf_jukebox.h"
+#include "modules/rf/rf_rolljam.h"
+#include "modules/rf/rf_rollback.h"
+#include "modules/rf/rf_rolljam_jammer.h"
+#include "modules/rf/rf_pocsag.h"
 
 void RFMenu::optionsMenu() {
     options = {
@@ -30,6 +37,14 @@ void RFMenu::optionsMenu() {
         {"Listen",          rf_listen                 }, // dev_eclipse
 #endif
         {"Bruteforce",      rf_bruteforce             }, // dev_eclipse
+        {"Tesla",           rf_tesla                  }, // willy v3
+        {"DeBruijn",        rf_debruijn               }, // willy v3
+        {"Jukebox",         rf_jukebox                }, // willy v3
+        {"Rolljam",         rf_rolljam                }, // willy v3
+        {"Rollback",        rf_rollback               }, // willy v3
+        {"Rolljam/Jammer",  rf_rolljam_jammer         }, // willy v3
+        {"Pocsag Read",     rf_pocsag_read            }, // willy v3
+        {"Pocsag Send",     rf_pocsag_send            }, // willy v3
         {"Jammer",          [=]() { RFJammer(true); } },
 #endif
         {"Config",          [this]() { configMenu(); }},
