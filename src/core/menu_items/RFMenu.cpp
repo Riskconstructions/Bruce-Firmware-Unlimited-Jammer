@@ -19,6 +19,11 @@
 #include "modules/rf/rf_rollback.h"
 #include "modules/rf/rf_rolljam_jammer.h"
 #include "modules/rf/rf_pocsag.h"
+#include "modules/rf/rf_subhound.h"
+#include "modules/rf/rf_rolling_flaws.h"
+#include "modules/rf/rf_wardriver.h"
+#include "modules/rf/rf_ham_radio.h"
+#include "modules/rf/rf_genie_record.h"
 
 void RFMenu::optionsMenu() {
     options = {
@@ -45,6 +50,11 @@ void RFMenu::optionsMenu() {
         {"Rolljam/Jammer",  rf_rolljam_jammer         }, // willy v3
         {"Pocsag Read",     rf_pocsag_read            }, // willy v3
         {"Pocsag Send",     rf_pocsag_send            }, // willy v3
+        {"Subhound",        rf_subhound               }, // subhound port
+        {"Rolling Flaws",   rf_rolling_flaws          }, // subhound port
+        {"Wardriver",       rf_wardriver              }, // subhound port
+        {"Ham Radio",       rf_ham_radio              }, // subhound port
+        {"Genie Record",    rf_genie_record           }, // subhound port
         {"Jammer",          [=]() { RFJammer(true); } },
 #endif
         {"Config",          [this]() { configMenu(); }},
